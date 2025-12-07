@@ -2,12 +2,16 @@
     margin: 0;
 }
 
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
 header {
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 400px;
-    background-color: rgb(174, 81, 232);
+    background-color: #274c77;
 }
 
 .header-image {
@@ -16,7 +20,7 @@ header {
 }
 
 main {
-    margin: 30px;
+    margin: 50px;
 }
 
 .intro {
@@ -29,13 +33,63 @@ main {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 30px;
+    margin-top: 10px;
 }
 
 .project-image {
     object-fit: cover;
-    max-width: 300px;
+    min-height: 200px;
+    width: 100%;
 }
 
 .card {
-    border: 2px solid black;
+    box-shadow: 1px 3px 5px rgb(87, 85, 85);
+    min-height: 400px;
+}
+
+.card h2, .card p, .icons {
+    margin: 10px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #274c77;
+    color: white;
+    min-height: 300px;
+    padding: 20px;
+}
+
+.footer-image {
+    max-width: 400px;
+    object-fit: contain;
+}
+
+.contact-info {
+    max-width: 300px;
+}
+
+.open-in-new {
+    width: 20px;
+}
+
+.project-name, .icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+i {
+    font-size: 20px;
+}
+
+.icons {
+    justify-content: center;
+    gap: 15px;
+}
+
+a {
+    text-decoration: none;
+    outline: none;
 }
