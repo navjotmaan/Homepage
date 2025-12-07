@@ -15,8 +15,27 @@ header {
     object-fit: contain;
 }
 
+main {
+    margin: 30px;
+}
+
 .intro {
     background-color: white;
     max-width: 600px;
     min-height: 200px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-image {
+    object-fit: cover;
+    max-width: 300px;
+}
+
+.card {
+    border: 2px solid black;
 }
