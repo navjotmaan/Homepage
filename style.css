@@ -199,17 +199,20 @@ a {
     }
 }
 
-@media (width >= 600px) and (width <= 1000px) {
+@media (width > 600px) and (width <= 1000px) {
     .intro {
         position: relative;
         margin-top: 50px;
         justify-content: center;
         align-items: center;
+        max-width: 600px;
+        width: 100%;
         box-shadow: 1px 3px 5px rgb(103, 99, 99);
     }
 
     .intro p, .intro h1 {
-        transform: translateX(30%);
+        margin-left: 170px;
+        width: auto;
     }
 
     .header-icons {
