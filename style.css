@@ -73,7 +73,7 @@ main {
     cursor: pointer;
 }
 
-.card h2, .card p, .icons {
+.card h3, .card p, .icons {
     margin: 10px;
 }
 
@@ -125,7 +125,6 @@ i {
 
 a {
     text-decoration: none;
-    outline: none;
 }
 
 .about-me {
@@ -154,6 +153,14 @@ a {
     display: flex;
     gap: 30px;
     margin-top: 10px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 20px;
 }
 
 @media (width <= 600px) {
